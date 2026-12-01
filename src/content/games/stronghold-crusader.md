@@ -5,6 +5,7 @@ genre: Castle-Building RTS
 summary: Playing the 50-mission Crusader Trail in the Definitive Edition and recording each mission. Unit, AI lord and trail references, with every number cited to its source.
 status: in-progress
 accent: "#d4a24c"
+logo: ../../assets/games/stronghold-crusader-logo.webp
 order: 3
 progress:
   # Live numbers are read from this sheet at build time. Everything below is
