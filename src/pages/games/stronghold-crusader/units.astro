@@ -1,0 +1,67 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import UnitLookup from '../../../components/react/UnitLookup.jsx';
+import data from '../../../data/shc-units.json';
+import '../../../styles/lookup.css';
+
+// Building order as the game's own roster groups them (the wiki's unit navbox).
+const buildings = [...new Set(data.units.map((u) => u.at))];
+const s = data.sources;
+const cited = [s.handbook, s.wiki, s.thegamer, s.preview];
+---
+
+<ToolPage
+  game="stronghold-crusader"
+  title="Stronghold Crusader DE units — cost, ratings and where to train | CrowGamer"
+  heading="Unit Reference"
+  description={`All ${data.units.length} Stronghold Crusader: Definitive Edition units and ${data.siege.length} siege engines: gold cost, equipment, where each is trained, and how they rate in melee, range, defense and speed.`}
+  lede="Gold is the hire cost; European units also need the listed equipment in the armory. No source publishes Definitive Edition hit points or damage, so ratings are a Steam guide's own words. ⚑ marks a unit where sources disagree."
+  wide
+>
+  <p class="alc-src shc-sources">
+    {cited.map((c, i) => (
+      <>
+        {i > 0 && ' · '}
+        <a href={c.url} target="_blank" rel="noopener noreferrer" title={c.title}>{c.label} ↗</a>
+      </>
+    ))}
+  </p>
+
+  <UnitLookup client:load units={data.units} buildings={buildings} />
+
+  <h2 class="section-title siege-title">Siege Engines</h2>
+  <p class="alc-src">
+    Built at the Engineer's Guild and crewed by engineers. Costs from
+    <a href={s.thegamer.url} target="_blank" rel="noopener noreferrer">TheGamer ↗</a>
+  </p>
+  <div class="alc-scroll">
+    <table class="alc-table shc-table siege">
+      <thead>
+        <tr><th>Engine</th><th class="num">Gold</th><th>Crew</th><th>Use</th></tr>
+      </thead>
+      <tbody>
+        {data.siege.map((e) => (
+          <tr>
+            <th scope="row">{e.name}</th>
+            <td class="num">{e.gold}</td>
+            <td>{e.crew ?? <span class="none">—</span>}</td>
+            <td>{e.role}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</ToolPage>
+
+<style>
+  .shc-sources a,
+  .alc-src a {
+    color: var(--accent);
+  }
+  .siege-title {
+    margin-top: 40px;
+  }
+  .siege {
+    margin-bottom: 48px;
+  }
+</style>

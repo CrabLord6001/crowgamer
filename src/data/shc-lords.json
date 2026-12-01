@@ -1,0 +1,699 @@
+{
+  "lords": [
+    {
+      "name": "The Rat",
+      "added": "Original",
+      "difficulty": "Very easy",
+      "melee": [
+        "Spearmen"
+      ],
+      "ranged": [
+        "Archers"
+      ],
+      "siege": [],
+      "style": "Weak economy and haphazard castles; tries to swamp you early.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Rat"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Snake",
+      "added": "Original",
+      "difficulty": "Easy",
+      "melee": [
+        "Spearmen",
+        "Slaves"
+      ],
+      "ranged": [
+        "Archers",
+        "Slingers",
+        "Arabian bowmen"
+      ],
+      "siege": [
+        "Catapults",
+        "Laddermen"
+      ],
+      "style": "Greedy and deceitful; fields cheap, light armies.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Snake"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Pig",
+      "added": "Original",
+      "difficulty": "Medium",
+      "melee": [
+        "Macemen"
+      ],
+      "ranged": [
+        "Crossbowmen"
+      ],
+      "siege": [
+        "Catapults",
+        "Battering rams"
+      ],
+      "style": "Brute force and fast units; predictable but hits hard.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Pig"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Wolf",
+      "added": "Original",
+      "difficulty": "Very hard",
+      "melee": [
+        "Pikemen",
+        "Swordsmen"
+      ],
+      "ranged": [
+        "Archers",
+        "Crossbowmen",
+        "Arabian bowmen",
+        "Horse archers"
+      ],
+      "siege": [
+        "Mangonels",
+        "Ballistae",
+        "Fire ballistae",
+        "Catapults",
+        "Trebuchets",
+        "Mantlets"
+      ],
+      "style": "Strong castles; heaviest units backed by siege engines.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Wolf"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "Saladin",
+      "added": "Original",
+      "difficulty": "Very hard",
+      "melee": [
+        "Arabian swordsmen",
+        "Assassins",
+        "Slaves"
+      ],
+      "ranged": [
+        "Arabian bowmen",
+        "Horse archers",
+        "Fire throwers"
+      ],
+      "siege": [
+        "Catapults",
+        "Fire ballistae",
+        "Mangonels",
+        "Ballistae"
+      ],
+      "style": "Best desert economy; patient, attacks from strength.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Saladin"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Caliph",
+      "added": "Original",
+      "difficulty": "Medium",
+      "melee": [
+        "Slaves",
+        "Arabian swordsmen"
+      ],
+      "ranged": [
+        "Arabian bowmen",
+        "Horse archers",
+        "Fire throwers"
+      ],
+      "siege": [
+        "Fire ballistae",
+        "Catapults"
+      ],
+      "style": "Defends with pitch and traps; sends slaves to burn your farms.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Caliph"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Sultan",
+      "added": "Original",
+      "difficulty": "Very easy",
+      "melee": [
+        "Arabian swordsmen"
+      ],
+      "ranged": [
+        "Arabian bowmen",
+        "Fire throwers",
+        "Slingers"
+      ],
+      "siege": [],
+      "style": "Prefers feasting to war; loyal troops, weak military sense.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Sultan"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "Richard the Lionheart",
+      "added": "Original",
+      "difficulty": "Medium to hard",
+      "melee": [
+        "Swordsmen",
+        "Pikemen",
+        "Tunnelers"
+      ],
+      "ranged": [
+        "Archers"
+      ],
+      "siege": [
+        "Mangonels",
+        "Ballistae",
+        "Catapults",
+        "Trebuchets",
+        "Battering rams",
+        "Siege towers"
+      ],
+      "style": "Fair economy, excellent at sieges.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Richard_The_Lionheart"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "Emperor Frederick",
+      "added": "Original",
+      "difficulty": "Hard",
+      "melee": [
+        "Swordsmen",
+        "Knights"
+      ],
+      "ranged": [
+        "Archers",
+        "Crossbowmen"
+      ],
+      "siege": [
+        "Mangonels",
+        "Catapults",
+        "Trebuchets"
+      ],
+      "style": "All-round strategist; builds slowly and attacks rarely.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Emperor_Frederick"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "King Philip",
+      "added": "Original",
+      "difficulty": "Medium",
+      "melee": [
+        "Knights",
+        "Spearmen"
+      ],
+      "ranged": [
+        "Archers"
+      ],
+      "siege": [
+        "Catapults"
+      ],
+      "style": "Leans on knights, often to his cost.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/King_Philip"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Wazir",
+      "added": "Original",
+      "difficulty": "Hard",
+      "melee": [
+        "Slaves",
+        "Arabian swordsmen"
+      ],
+      "ranged": [
+        "Arabian bowmen",
+        "Horse archers",
+        "Fire throwers"
+      ],
+      "siege": [
+        "Trebuchets",
+        "Fire ballistae"
+      ],
+      "style": "Works his people hard; a generous ally with wood, stone and bread.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Wazir"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Emir",
+      "added": "Original",
+      "difficulty": "Hard",
+      "melee": [
+        "Arabian swordsmen"
+      ],
+      "ranged": [
+        "Archers",
+        "Arabian bowmen",
+        "Horse archers"
+      ],
+      "siege": [
+        "Mangonels",
+        "Catapults",
+        "Fire ballistae"
+      ],
+      "style": "Large, productive economy that pays for wave after wave.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Emir"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Nizar",
+      "added": "Original",
+      "difficulty": "Medium to hard",
+      "melee": [
+        "Assassins",
+        "Slaves"
+      ],
+      "ranged": [
+        "Arabian bowmen"
+      ],
+      "siege": [
+        "Fire ballistae"
+      ],
+      "style": "Builds around assassins.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Nizar"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Sheriff",
+      "added": "Original",
+      "difficulty": "Medium",
+      "melee": [
+        "Macemen",
+        "Assassins",
+        "Slaves"
+      ],
+      "ranged": [
+        "Crossbowmen",
+        "Fire throwers"
+      ],
+      "siege": [
+        "Catapults",
+        "Fire ballistae"
+      ],
+      "style": "Heavy taxes and underhanded tactics.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Sheriff"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Marshal",
+      "added": "Original",
+      "difficulty": "Medium",
+      "melee": [
+        "Swordsmen",
+        "Knights"
+      ],
+      "ranged": [
+        "Archers"
+      ],
+      "siege": [
+        "Catapults",
+        "Trebuchets"
+      ],
+      "style": "Weak at first; a threat later if he has iron nearby.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Marshal"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Abbot",
+      "added": "Original",
+      "difficulty": "Medium",
+      "melee": [
+        "Monks"
+      ],
+      "ranged": [
+        "Archers"
+      ],
+      "siege": [
+        "Catapults"
+      ],
+      "style": "Masses monks to pull down walls.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Abbot"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Sentinel",
+      "added": "Definitive Edition",
+      "difficulty": "Medium",
+      "melee": [
+        "Macemen",
+        "Pikemen",
+        "Demolishers"
+      ],
+      "ranged": [
+        "Crossbowmen"
+      ],
+      "siege": [
+        "Ballistae",
+        "Catapults",
+        "Portable shields"
+      ],
+      "style": "Templar who pairs crossbows with macemen and demolishers.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Sentinel"
+        },
+        {
+          "label": "Worthplaying",
+          "url": "https://www.worthplaying.com/article/2025/5/1/news/145990-stronghold-crusader-definitive-edition-details-its-new-units-and-ai-characters-trailer/"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Kāhinah",
+      "added": "Definitive Edition",
+      "difficulty": "Medium",
+      "melee": [
+        "Eunuchs",
+        "Heavy camels"
+      ],
+      "ranged": [],
+      "siege": [],
+      "style": "Desert priestess with a balanced Bedouin army.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Kāhinah"
+        },
+        {
+          "label": "Worthplaying",
+          "url": "https://www.worthplaying.com/article/2025/5/1/news/145990-stronghold-crusader-definitive-edition-details-its-new-units-and-ai-characters-trailer/"
+        }
+      ],
+      "conflicts": [
+        "Troops and difficulty come from Worthplaying; the wiki page lists none yet."
+      ]
+    },
+    {
+      "name": "The Jewel",
+      "added": "Definitive Edition",
+      "difficulty": "Medium",
+      "melee": [
+        "Pikemen",
+        "Swordsmen",
+        "Knights"
+      ],
+      "ranged": [
+        "Crossbowmen"
+      ],
+      "siege": [
+        "Catapults"
+      ],
+      "style": "Sir Longarm's niece; knights raid your economy.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Jewel"
+        }
+      ],
+      "conflicts": [
+        "Firefly counts four new lords at launch (20 in all); the wiki lists five non-DLC Definitive Edition lords. Sources here do not settle which of the Jewel, the Nomad and the Crocodile arrived later."
+      ]
+    },
+    {
+      "name": "The Nomad",
+      "added": "Definitive Edition",
+      "difficulty": "Medium",
+      "melee": [
+        "Skirmishers",
+        "Sappers",
+        "Camel lancers"
+      ],
+      "ranged": [
+        "Skirmishers"
+      ],
+      "siege": [],
+      "style": "Fast, frequent early attacks.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Nomad"
+        }
+      ],
+      "conflicts": [
+        "Firefly counts four new lords at launch (20 in all); the wiki lists five non-DLC Definitive Edition lords. Sources here do not settle which of the Jewel, the Nomad and the Crocodile arrived later."
+      ]
+    },
+    {
+      "name": "The Crocodile",
+      "added": "Definitive Edition",
+      "difficulty": null,
+      "melee": [],
+      "ranged": [],
+      "siege": [],
+      "style": "Marsh lord who waits, then raids when you are weak.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Crocodile"
+        }
+      ],
+      "conflicts": [
+        "Firefly counts four new lords at launch (20 in all); the wiki lists five non-DLC Definitive Edition lords. Sources here do not settle which of the Jewel, the Nomad and the Crocodile arrived later."
+      ]
+    },
+    {
+      "name": "The Canary",
+      "added": "DLC: The Canary & The Trader",
+      "difficulty": null,
+      "melee": [],
+      "ranged": [],
+      "siege": [],
+      "style": "The Rat's half-sister.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Canary"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Trader",
+      "added": "DLC: The Canary & The Trader",
+      "difficulty": null,
+      "melee": [
+        "Arabian swordsmen",
+        "Slaves",
+        "Heavy camels"
+      ],
+      "ranged": [
+        "Arabian bowmen",
+        "Slingers",
+        "Skirmishers"
+      ],
+      "siege": [
+        "Ballistae"
+      ],
+      "style": "Profit-driven; harasses with slingers, skirmishers and heavy camels.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Trader"
+        }
+      ],
+      "conflicts": [
+        "Troops are read from the wiki strategy text, not its infobox."
+      ]
+    },
+    {
+      "name": "The Sergeant",
+      "added": "DLC: The Sergeant & The Lioness",
+      "difficulty": null,
+      "melee": [],
+      "ranged": [],
+      "siege": [],
+      "style": "Veteran campaigner who runs his castle like a camp.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Sergeant"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Lioness",
+      "added": "DLC: The Sergeant & The Lioness",
+      "difficulty": null,
+      "melee": [
+        "Spearmen",
+        "Macemen"
+      ],
+      "ranged": [
+        "Crossbowmen"
+      ],
+      "siege": [
+        "Catapults"
+      ],
+      "style": "Bandit queen of the deep sands.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Lioness"
+        }
+      ],
+      "conflicts": [
+        "The wiki's troop list for the Lioness is identical to Bullseye's and may be a copy error."
+      ]
+    },
+    {
+      "name": "Baldwin",
+      "added": "DLC: Baldwin & Bullseye",
+      "difficulty": null,
+      "melee": [
+        "Swordsmen",
+        "Arabian swordsmen",
+        "Pikemen",
+        "Knights",
+        "Demolishers"
+      ],
+      "ranged": [
+        "Archers",
+        "Crossbowmen",
+        "Arabian bowmen",
+        "Horse archers"
+      ],
+      "siege": [
+        "Catapults",
+        "Battering rams"
+      ],
+      "style": "The Leper King; mixes European and Arabian troops.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Baldwin"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "Bullseye",
+      "added": "DLC: Baldwin & Bullseye",
+      "difficulty": "Medium",
+      "melee": [
+        "Spearmen",
+        "Macemen"
+      ],
+      "ranged": [
+        "Crossbowmen"
+      ],
+      "siege": [
+        "Catapults"
+      ],
+      "style": "Crossbow-heavy; attacks like the Pig but weaker.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Bullseye"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "The Surgeon",
+      "added": "DLC: The Surgeon and Baibars",
+      "difficulty": null,
+      "melee": [],
+      "ranged": [],
+      "siege": [],
+      "style": "Defensive; strong economy, slow to provoke.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/The_Surgeon"
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "name": "Baibars",
+      "added": "DLC: The Surgeon and Baibars",
+      "difficulty": null,
+      "melee": [],
+      "ranged": [],
+      "siege": [],
+      "style": "Former slave turned sultan; ruthless and efficient.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Baibars"
+        }
+      ],
+      "conflicts": []
+    }
+  ]
+}

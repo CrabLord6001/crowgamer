@@ -1,0 +1,119 @@
+---
+import { getEntry } from 'astro:content';
+import ToolPage from '../../../layouts/ToolPage.astro';
+import { fetchTrailMarks } from '../../../lib/shc-trail';
+import data from '../../../data/shc-trail.json';
+import units from '../../../data/shc-units.json';
+import '../../../styles/lookup.css';
+
+const game = await getEntry('games', 'stronghold-crusader');
+const sheetId = game?.data.progress?.sheetId;
+const marks = sheetId ? await fetchTrailMarks(sheetId) : null;
+
+const missions = data.missions.map((m) => ({ ...m, mark: marks?.get(m.n) }));
+const done = missions.filter((m) => m.mark?.done).length;
+const s = units.sources;
+const none = 'Not in the walkthrough';
+---
+
+<ToolPage
+  game="stronghold-crusader"
+  title="Stronghold Crusader DE Crusader Trail — all 50 missions | CrowGamer"
+  heading="Crusader Trail"
+  description="All 50 missions of the Stronghold Crusader Crusader Trail with each mission's opponents, allies and starting gold, marked off as the playthrough goes."
+  lede={`${done} of ${missions.length} done. Opponents, allies and starting gold come from the Stronghold Heaven walkthrough for each mission, written for the 2002 game; the Definitive Edition may have changed a setup, and the recorded missions will show where it has.`}
+  wide
+>
+  <p class="alc-src">
+    <a href={s.heaven.url} target="_blank" rel="noopener noreferrer">Stronghold Heaven ↗</a>
+    · <a href={s.speedrun.url} target="_blank" rel="noopener noreferrer" title={s.speedrun.title}>speedrun.com (DE mission list) ↗</a>
+    · <a href={s.wikitrail.url} target="_blank" rel="noopener noreferrer">Wiki ↗</a>
+  </p>
+
+  <div class="alc-scroll">
+    <table class="alc-table shc-table trail">
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>Mission</th>
+          <th>Opponents</th>
+          <th>Allies</th>
+          <th>Starting gold</th>
+          <th>Done</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          missions.map((m) => (
+            <>
+              <tr class:list={{ won: m.mark?.done }}>
+                <td class="num">{m.n}</td>
+                <th scope="row">
+                  <span class="shc-name">
+                    {m.name}
+                    {m.conflict && <span class="flag" title="Sources disagree; see below">⚑</span>}
+                  </span>
+                  <span class="shc-sub links">
+                    <a href={m.walkthrough} target="_blank" rel="noopener noreferrer">Walkthrough ↗</a>
+                    {m.video && (
+                      <a href={`https://www.youtube.com/watch?v=${m.video}`} target="_blank" rel="noopener noreferrer">
+                        ▶ Video
+                      </a>
+                    )}
+                  </span>
+                </th>
+                <td>{m.enemies.length ? m.enemies.join('; ') : <span class="none">{none}</span>}</td>
+                <td>{m.allies.length ? m.allies.join('; ') : <span class="none">—</span>}</td>
+                <td class="nowrap">{m.gold ?? <span class="none">{none}</span>}</td>
+                <td class="nowrap">{m.mark?.done ? <span class="tick">✓ {m.mark.date ?? ''}</span> : <span class="none">—</span>}</td>
+              </tr>
+              {m.conflict && (
+                <tr class="shc-noterow">
+                  <td />
+                  <td colspan="5"><p class="shc-conflict">⚑ {m.conflict}</p></td>
+                </tr>
+              )}
+            </>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+</ToolPage>
+
+<style>
+  .alc-src a,
+  .links a {
+    color: var(--accent);
+  }
+  .links {
+    display: flex;
+    gap: 12px;
+  }
+  .links a:hover {
+    text-decoration: underline;
+  }
+  .trail {
+    margin-bottom: 48px;
+  }
+  .trail td:nth-child(3) {
+    min-width: 220px;
+  }
+  .trail .none {
+    color: var(--dim);
+    font-style: italic;
+  }
+  .tick {
+    color: var(--accent);
+    font-family: var(--mono);
+    font-size: 14px;
+  }
+  .flag {
+    color: var(--accent);
+    font-size: 12px;
+  }
+  tr.won th,
+  tr.won td {
+    background: var(--accent-dim);
+  }
+</style>

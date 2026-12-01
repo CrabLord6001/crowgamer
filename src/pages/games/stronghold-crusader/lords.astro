@@ -1,0 +1,121 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import data from '../../../data/shc-lords.json';
+import units from '../../../data/shc-units.json';
+import '../../../styles/lookup.css';
+
+const s = units.sources;
+const groups = [
+  { title: 'Original lords', rows: data.lords.filter((l) => l.added === 'Original') },
+  { title: 'Added in the Definitive Edition', rows: data.lords.filter((l) => l.added === 'Definitive Edition') },
+  { title: 'DLC lords', rows: data.lords.filter((l) => l.added.startsWith('DLC')) },
+];
+const list = (a: string[]) => (a.length ? a.join(', ') : null);
+---
+
+<ToolPage
+  game="stronghold-crusader"
+  title="Stronghold Crusader DE AI lords — every opponent and their army | CrowGamer"
+  heading="AI Lords"
+  description={`All ${data.lords.length} AI lords in Stronghold Crusader: Definitive Edition and its DLC, with difficulty, play style and the troops and siege engines each one fields.`}
+  lede="Difficulty and troop lists are the wiki's; a dash means the wiki has not filled them in yet. Play-style lines are short summaries of each lord's wiki page."
+  wide
+>
+  <p class="alc-src">
+    <a href={s.wiki.url.replace('Stronghold_Crusader_-_Units', 'Gallery_-_Characters')} target="_blank" rel="noopener noreferrer">Wiki ↗</a>
+    · <a href={s.firefly.url} target="_blank" rel="noopener noreferrer" title={s.firefly.title}>Firefly ↗</a>
+    · <a href={s.steam.url} target="_blank" rel="noopener noreferrer">Steam (DLC) ↗</a>
+  </p>
+
+  <div class="alc-scroll">
+    <table class="alc-table shc-table lords">
+      <thead>
+        <tr>
+          <th>Lord</th>
+          <th>Difficulty</th>
+          <th>Melee</th>
+          <th>Ranged</th>
+          <th>Siege</th>
+        </tr>
+      </thead>
+      {
+        groups.map((g) => (
+          <tbody>
+            <tr class="grp">
+              <th colspan="5">{g.title} <span class="cnt">{g.rows.length}</span></th>
+            </tr>
+            {g.rows.map((l) => (
+              <>
+                <tr>
+                  <th scope="row">
+                    <span class="shc-name">
+                      <a href={l.links[0].url} target="_blank" rel="noopener noreferrer">{l.name}</a>
+                      {l.conflicts.length > 0 && <span class="flag" title="Sources disagree; see below">⚑</span>}
+                    </span>
+                    <span class="shc-sub">
+                      {l.added.startsWith('DLC') ? `${l.added.slice(5)} · ` : ''}
+                      {l.style}
+                    </span>
+                  </th>
+                  <td class="nowrap">{l.difficulty ?? <span class="none">—</span>}</td>
+                  <td>{list(l.melee) ?? <span class="none">—</span>}</td>
+                  <td>{list(l.ranged) ?? <span class="none">—</span>}</td>
+                  <td>{list(l.siege) ?? <span class="none">—</span>}</td>
+                </tr>
+                {l.conflicts.length > 0 && (
+                  <tr class="shc-noterow">
+                    <td colspan="5">
+                      {l.conflicts.map((c) => (
+                        <p class="shc-conflict">
+                          ⚑ {c}
+                          {c.includes('Worthplaying') && l.links[1] && (
+                            <>
+                              {' '}
+                              <a href={l.links[1].url} target="_blank" rel="noopener noreferrer">Worthplaying ↗</a>
+                            </>
+                          )}
+                        </p>
+                      ))}
+                    </td>
+                  </tr>
+                )}
+              </>
+            ))}
+          </tbody>
+        ))
+      }
+    </table>
+  </div>
+</ToolPage>
+
+<style>
+  .alc-src a {
+    color: var(--accent);
+  }
+  .lords {
+    margin-bottom: 48px;
+  }
+  .lords td {
+    min-width: 120px;
+  }
+  .grp th {
+    padding-top: 22px;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  tbody:first-of-type .grp th {
+    padding-top: 6px;
+  }
+  .cnt {
+    color: var(--dim);
+    font-family: var(--mono);
+    margin-left: 6px;
+  }
+  .flag {
+    color: var(--accent);
+    font-size: 12px;
+  }
+</style>
