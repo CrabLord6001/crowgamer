@@ -11,14 +11,16 @@ interface Props {
   lede?: string;
   /** Let the tool use the full width rather than the text column */
   wide?: boolean;
+  /** Wider still, for tables with a dozen columns */
+  xwide?: boolean;
 }
 
-const { game: slug, title, heading, description, lede, wide } = Astro.props;
+const { game: slug, title, heading, description, lede, wide, xwide } = Astro.props;
 const game = await getEntry('games', slug);
 ---
 
 <Base title={title} description={description} accent={game?.data.accent} current={slug}>
-  <div class:list={['wrap', { wide }]}>
+  <div class:list={['wrap', { wide, xwide }]}>
     <header class="hero">
       <a href={`/games/${slug}/`} class="back">← {game?.data.title ?? 'Back'}</a>
       <h1>{heading}</h1>
@@ -32,6 +34,14 @@ const game = await getEntry('games', slug);
 <style>
   .wrap.wide {
     max-width: 1180px;
+  }
+  .wrap.xwide {
+    max-width: 1440px;
+  }
+  @media (min-width: 900px) {
+    .wrap.xwide {
+      padding: 0 40px;
+    }
   }
   .hero {
     padding: 36px 0 20px;

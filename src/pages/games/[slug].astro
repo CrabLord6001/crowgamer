@@ -20,7 +20,14 @@ const { Content } = await render(game);
 // can't be read, so an outage degrades to stale data rather than a failed build.
 let progress = d.progress;
 if (d.progress?.sheetId) {
-  const live = await fetchProgress(d.progress.sheetId, d.progress.sheetTab);
+  // The frontmatter snapshot's tracker labels say which rows to read, so a new
+  // game's sheet needs no code change here.
+  const labels = d.progress.trackers.map((t) => t.label);
+  const live = await fetchProgress(
+    d.progress.sheetId,
+    d.progress.sheetTab,
+    labels.length ? labels : undefined
+  );
   if (live) {
     progress = {
       ...d.progress,
@@ -75,7 +82,7 @@ const statusLabel = {
       tools.length > 0 && (
         <section>
           <h2 class="section-title">Tools &amp; Guides</h2>
-          <div class="tools">
+          <div class:list={['tools', { pairs: tools.length % 2 === 0 && tools.length <= 4 }]}>
             {tools.map((tool) => (
               <ToolCard tool={tool} slug={game.id} />
             ))}
@@ -168,6 +175,17 @@ const statusLabel = {
   }
   .tools > :global(*) {
     flex: 0 1 300px;
+  }
+  /* Two or four tools fill the row as two equal columns, matching the tips
+     grid below; three to a row would strand the fourth on a line of its own. */
+  .tools.pairs {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 720px) {
+    .tools.pairs {
+      grid-template-columns: repeat(2, 1fr);
+    }
   }
 
   /* Two columns rather than auto-fit: at the 1000px wrap auto-fit gives three,

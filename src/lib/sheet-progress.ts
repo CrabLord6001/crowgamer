@@ -25,6 +25,7 @@ const num = (s: string | undefined) => {
   return Number.isFinite(n) ? n : 0;
 };
 
+/** Skyrim's tracker rows. Other games pass their own labels. */
 const TRACKERS = [
   'Locations cleared',
   'Achievements unlocked',
@@ -40,7 +41,9 @@ const NOTES: { label: string; match: string }[] = [
 
 export async function fetchProgress(
   spreadsheetId: string,
-  tab = 'Progress'
+  tab = 'Progress',
+  /** Row labels to read as trackers. Defaults to Skyrim's. */
+  labels: string[] = TRACKERS
 ): Promise<SheetProgress | null> {
   const rows = await fetchSheetRows(spreadsheetId, tab, 'progress');
   if (!rows) {
@@ -57,7 +60,7 @@ export async function fetchProgress(
     return null;
   }
 
-  const trackers = TRACKERS.map((label) => {
+  const trackers = labels.map((label) => {
     const r = find(label);
     return r ? { label, done: num(r[1]), total: num(r[2]) } : null;
   }).filter((t): t is NonNullable<typeof t> => t !== null && t.total > 0);

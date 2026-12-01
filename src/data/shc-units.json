@@ -1,0 +1,736 @@
+{
+  "sources": {
+    "handbook": {
+      "label": "Steam guide",
+      "title": "Crusader's Handbook (Dmitry Light, updated Oct 15, 2025)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3542689162"
+    },
+    "wiki": {
+      "label": "Wiki",
+      "title": "Stronghold Wiki (Fandom)",
+      "url": "https://stronghold.fandom.com/wiki/Stronghold_Crusader_-_Units"
+    },
+    "thegamer": {
+      "label": "TheGamer",
+      "title": "Complete Guide To Combat Units (Matt Arnold, Jul 19, 2025)",
+      "url": "https://www.thegamer.com/stronghold-crusader-definitive-edition-combat-unit-guide/"
+    },
+    "preview": {
+      "label": "Steam thread",
+      "title": "Meet all the new units (community thread, Jan 22, 2025, pre-release)",
+      "url": "https://steamcommunity.com/app/3024040/discussions/0/597390631228170411"
+    },
+    "firefly": {
+      "label": "Firefly",
+      "title": "What is new in Stronghold Crusader: Definitive Edition? (Firefly help center)",
+      "url": "https://firefly-studios.helpshift.com/hc/en/18-stronghold-crusader-definitive-edition/faq/595-what-is-new-in-stronghold-crusader-definitive-edition-1738604932/"
+    },
+    "steam": {
+      "label": "Steam",
+      "title": "Steam store page",
+      "url": "https://store.steampowered.com/app/3024040/"
+    },
+    "worthplaying": {
+      "label": "Worthplaying",
+      "title": "Details Its New Units And AI Characters (May 1, 2025)",
+      "url": "https://www.worthplaying.com/article/2025/5/1/news/145990-stronghold-crusader-definitive-edition-details-its-new-units-and-ai-characters-trailer/"
+    },
+    "heavenhp": {
+      "label": "HP table",
+      "title": "Unit Health Table (sethyboy, Stronghold Heaven, Feb 17, 2009; read from Crusader Extreme game memory)",
+      "url": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=5681"
+    },
+    "heaven": {
+      "label": "Stronghold Heaven",
+      "title": "Skirmish Trail Walkthroughs",
+      "url": "https://stronghold.heavengames.com/sc/dl/walkthrus/"
+    },
+    "speedrun": {
+      "label": "speedrun.com",
+      "title": "Stronghold Crusader: The Definitive Edition levels",
+      "url": "https://www.speedrun.com/Stronghold_Crusader_The_Definitive_Edition/levels"
+    },
+    "wikitrail": {
+      "label": "Wiki",
+      "title": "Stronghold Crusader - Skirmish Walkthroughs",
+      "url": "https://stronghold.fandom.com/wiki/Stronghold_Crusader_-_Skirmish_Walkthroughs"
+    }
+  },
+  "units": [
+    {
+      "name": "Archer",
+      "at": "Barracks",
+      "gold": 12,
+      "equipment": "Bow",
+      "melee": "Low",
+      "ranged": "Medium",
+      "defense": "Low",
+      "speed": "High",
+      "ladders": true,
+      "moat": true,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Archer/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [],
+      "hp": 10000,
+      "arrows": 5,
+      "bolts": 1
+    },
+    {
+      "name": "Spearman",
+      "at": "Barracks",
+      "gold": 8,
+      "equipment": "Spear",
+      "melee": "Medium",
+      "ranged": null,
+      "defense": "Low",
+      "speed": "Medium",
+      "ladders": true,
+      "moat": true,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Spearman/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [
+        "Wiki rates spearman damage Low; the Steam guide rates melee Medium."
+      ],
+      "hp": 10000,
+      "arrows": 4,
+      "bolts": 1
+    },
+    {
+      "name": "Maceman",
+      "at": "Barracks",
+      "gold": 20,
+      "equipment": "Mace, leather armor",
+      "melee": "High",
+      "ranged": null,
+      "defense": "Medium",
+      "speed": "Medium",
+      "ladders": true,
+      "moat": true,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Maceman/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [
+        "Speed: the Steam guide says Medium; the wiki says Very fast and TheGamer calls macemen extremely fast."
+      ],
+      "hp": 15000,
+      "arrows": 15,
+      "bolts": 3
+    },
+    {
+      "name": "Crossbowman",
+      "at": "Barracks",
+      "gold": 20,
+      "equipment": "Crossbow, leather armor",
+      "melee": "Low",
+      "ranged": "Best",
+      "defense": "Medium",
+      "speed": "Slow",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Crossbowman/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [],
+      "hp": 15000,
+      "arrows": 10,
+      "bolts": 3
+    },
+    {
+      "name": "Pikeman",
+      "at": "Barracks",
+      "gold": 20,
+      "equipment": "Pike, metal armor",
+      "melee": "Medium",
+      "ranged": null,
+      "defense": "High",
+      "speed": "Slow",
+      "ladders": false,
+      "moat": true,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Pikeman/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [
+        "Wiki rates pikeman damage Low; the Steam guide rates melee Medium."
+      ],
+      "hp": 50000,
+      "arrows": 50,
+      "bolts": 17
+    },
+    {
+      "name": "Swordsman",
+      "at": "Barracks",
+      "gold": 40,
+      "equipment": "Sword, metal armor",
+      "melee": "Best",
+      "ranged": null,
+      "defense": "Best",
+      "speed": "Lowest",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Swordsman/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [],
+      "hp": 25000,
+      "arrows": 167,
+      "bolts": 12
+    },
+    {
+      "name": "Knight",
+      "at": "Barracks",
+      "gold": 40,
+      "equipment": "Sword, metal armor, horse",
+      "melee": "Best",
+      "ranged": null,
+      "defense": "High",
+      "speed": "Best",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Knight/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [],
+      "hp": 20000,
+      "arrows": 134,
+      "bolts": 8
+    },
+    {
+      "name": "Arabian Bowman",
+      "at": "Mercenary Post",
+      "gold": 75,
+      "equipment": null,
+      "melee": "Low",
+      "ranged": "High+",
+      "defense": "Low",
+      "speed": "High",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Arabian_bowman/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [],
+      "hp": 12000,
+      "arrows": 6,
+      "bolts": 2
+    },
+    {
+      "name": "Slave",
+      "at": "Mercenary Post",
+      "gold": 5,
+      "equipment": null,
+      "melee": "Extremely low",
+      "ranged": null,
+      "defense": "Extremely low",
+      "speed": "High",
+      "ladders": false,
+      "moat": true,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Slave/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [],
+      "hp": 6000,
+      "arrows": 1,
+      "bolts": 1
+    },
+    {
+      "name": "Slinger",
+      "at": "Mercenary Post",
+      "gold": 12,
+      "equipment": null,
+      "melee": "Very low",
+      "ranged": "Low, close range",
+      "defense": "Very low",
+      "speed": "Medium",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Slinger"
+        }
+      ],
+      "conflicts": [
+        "Speed: the Steam guide says Medium; the wiki says Fast."
+      ],
+      "hp": 9000,
+      "arrows": 3,
+      "bolts": 2
+    },
+    {
+      "name": "Assassin",
+      "at": "Mercenary Post",
+      "gold": 60,
+      "equipment": null,
+      "melee": "Medium",
+      "ranged": null,
+      "defense": "Medium",
+      "speed": "Medium",
+      "ladders": true,
+      "moat": false,
+      "note": "Climbs walls without ladders; hidden while no enemy is near and it is not attacking.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Assassin/Stronghold_Crusader_1_&_2"
+        }
+      ],
+      "conflicts": [
+        "Speed: the Steam guide says Medium; the wiki says Fast.",
+        "Wiki rates assassin damage High; the Steam guide rates melee Medium."
+      ],
+      "hp": 15000,
+      "arrows": 10,
+      "bolts": 2
+    },
+    {
+      "name": "Horse Archer",
+      "at": "Mercenary Post",
+      "gold": 80,
+      "equipment": null,
+      "melee": "Low",
+      "ranged": "High, fires on the move",
+      "defense": "Low",
+      "speed": "Best",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Horse_archer/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [],
+      "hp": 10000,
+      "arrows": 8,
+      "bolts": 2
+    },
+    {
+      "name": "Arabian Swordsman",
+      "at": "Mercenary Post",
+      "gold": 80,
+      "equipment": null,
+      "melee": "High",
+      "ranged": null,
+      "defense": "High",
+      "speed": "Low",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Arabian_swordsman/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [],
+      "hp": 20000,
+      "arrows": 67,
+      "bolts": 3
+    },
+    {
+      "name": "Fire Thrower",
+      "at": "Mercenary Post",
+      "gold": 100,
+      "equipment": null,
+      "melee": "Low",
+      "ranged": "Fire, close range",
+      "defense": "Low",
+      "speed": "Low",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Fire_thrower/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [],
+      "hp": 7000,
+      "arrows": 6,
+      "bolts": 1
+    },
+    {
+      "name": "Skirmisher",
+      "at": "Bedouin Stockade",
+      "gold": 25,
+      "equipment": null,
+      "melee": "Medium",
+      "ranged": "Low, close range",
+      "defense": "Medium",
+      "speed": "High",
+      "ladders": true,
+      "moat": true,
+      "note": null,
+      "links": [],
+      "conflicts": [
+        "Pre-release Steam thread (Jan 2025) rates speed moderate and armor low."
+      ],
+      "hp": null,
+      "arrows": null,
+      "bolts": null
+    },
+    {
+      "name": "Sapper",
+      "at": "Bedouin Stockade",
+      "gold": 50,
+      "equipment": null,
+      "melee": "Low (high vs buildings)",
+      "ranged": null,
+      "defense": "Medium (high vs fire and traps)",
+      "speed": "Medium",
+      "ladders": false,
+      "moat": true,
+      "note": null,
+      "links": [],
+      "conflicts": [],
+      "hp": null,
+      "arrows": null,
+      "bolts": null
+    },
+    {
+      "name": "Camel Lancer",
+      "at": "Bedouin Stockade",
+      "gold": 40,
+      "equipment": null,
+      "melee": "Medium",
+      "ranged": null,
+      "defense": "Medium",
+      "speed": "Best",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [],
+      "conflicts": [
+        "Pre-release Steam thread (Jan 2025) rates speed very fast."
+      ],
+      "hp": null,
+      "arrows": null,
+      "bolts": null
+    },
+    {
+      "name": "Heavy Camel",
+      "at": "Bedouin Stockade",
+      "gold": 100,
+      "equipment": null,
+      "melee": "High",
+      "ranged": "High+",
+      "defense": "High",
+      "speed": "High",
+      "ladders": false,
+      "moat": false,
+      "note": "Needs two peasants to recruit, per the Steam guide.",
+      "links": [],
+      "conflicts": [],
+      "hp": null,
+      "arrows": null,
+      "bolts": null
+    },
+    {
+      "name": "Demolisher",
+      "at": "Bedouin Stockade",
+      "gold": 80,
+      "equipment": null,
+      "melee": "Medium (best vs buildings)",
+      "ranged": null,
+      "defense": "High (best vs fire, traps, arrows)",
+      "speed": "Low",
+      "ladders": false,
+      "moat": true,
+      "note": "Carries a shield with its own health pool.",
+      "links": [],
+      "conflicts": [
+        "Pre-release Steam thread (Jan 2025) rates hit points and armor mid."
+      ],
+      "hp": null,
+      "arrows": null,
+      "bolts": null
+    },
+    {
+      "name": "Eunuch",
+      "at": "Bedouin Stockade",
+      "gold": 100,
+      "equipment": null,
+      "melee": "Best, hits an area",
+      "ranged": null,
+      "defense": "Medium",
+      "speed": "Lowest",
+      "ladders": false,
+      "moat": true,
+      "note": null,
+      "links": [],
+      "conflicts": [
+        "Pre-release Steam thread (Jan 2025) rates hit points and armor high."
+      ],
+      "hp": null,
+      "arrows": null,
+      "bolts": null
+    },
+    {
+      "name": "Healer",
+      "at": "Bedouin Stockade",
+      "gold": 100,
+      "equipment": null,
+      "melee": null,
+      "ranged": null,
+      "defense": "Very low",
+      "speed": "High",
+      "ladders": false,
+      "moat": false,
+      "note": "Heals other units, not itself.",
+      "links": [],
+      "conflicts": [
+        "Pre-release Steam thread (Jan 2025) rates speed slow."
+      ],
+      "hp": null,
+      "arrows": null,
+      "bolts": null
+    },
+    {
+      "name": "Ambusher",
+      "at": "Bedouin Stockade",
+      "gold": 130,
+      "equipment": null,
+      "melee": "Very low",
+      "ranged": "Fire, close range",
+      "defense": "Low (hidden while standing still)",
+      "speed": "Low",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [],
+      "conflicts": [
+        "Pre-release Steam thread (Jan 2025) rates armor mid and speed moderate."
+      ],
+      "hp": null,
+      "arrows": null,
+      "bolts": null
+    },
+    {
+      "name": "Black Monk",
+      "at": "Cathedral / Grand Mosque",
+      "gold": 10,
+      "equipment": null,
+      "melee": "Medium",
+      "ranged": null,
+      "defense": "Low+",
+      "speed": "Low",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Monk"
+        }
+      ],
+      "conflicts": [],
+      "hp": null,
+      "arrows": null,
+      "bolts": null
+    },
+    {
+      "name": "Temple Guard",
+      "at": "Cathedral / Grand Mosque",
+      "gold": 10,
+      "equipment": null,
+      "melee": "Medium",
+      "ranged": null,
+      "defense": "Low+",
+      "speed": "Low",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [],
+      "conflicts": [],
+      "hp": null,
+      "arrows": null,
+      "bolts": null
+    },
+    {
+      "name": "Tunneler",
+      "at": "Engineer's Guild",
+      "gold": 30,
+      "equipment": null,
+      "melee": "Medium",
+      "ranged": null,
+      "defense": "Very low",
+      "speed": "High",
+      "ladders": false,
+      "moat": false,
+      "note": "Collapses walls and small towers; square and round towers cannot be undermined, per the Steam guide.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Tunneler"
+        }
+      ],
+      "conflicts": [],
+      "hp": 10000,
+      "arrows": 2,
+      "bolts": 1
+    },
+    {
+      "name": "Engineer",
+      "at": "Engineer's Guild",
+      "gold": 30,
+      "equipment": null,
+      "melee": null,
+      "ranged": null,
+      "defense": "Very low",
+      "speed": "Medium",
+      "ladders": false,
+      "moat": true,
+      "note": "Crews siege engines and pours boiling oil.",
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Engineer's_Guild/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [],
+      "hp": 5000,
+      "arrows": 3,
+      "bolts": 1
+    },
+    {
+      "name": "Ladderman",
+      "at": "Engineer's Guild",
+      "gold": 4,
+      "equipment": null,
+      "melee": null,
+      "ranged": null,
+      "defense": "Very low",
+      "speed": "High",
+      "ladders": false,
+      "moat": false,
+      "note": null,
+      "links": [
+        {
+          "label": "Wiki",
+          "url": "https://stronghold.fandom.com/wiki/Ladderman/Stronghold_Crusader"
+        }
+      ],
+      "conflicts": [
+        "Cost: the wiki and TheGamer give 4 gold; the Steam guide table gives 30 but its own text calls laddermen cheaper than slaves (5)."
+      ],
+      "hp": 5000,
+      "arrows": 5,
+      "bolts": 2
+    }
+  ],
+  "siege": [
+    {
+      "name": "Ballista",
+      "gold": 50,
+      "crew": "2 engineers, on a square or round tower",
+      "role": "Long-range bolts that break siege engines and armored units",
+      "hp": null,
+      "arrows": null,
+      "bolts": null
+    },
+    {
+      "name": "Mangonel",
+      "gold": 50,
+      "crew": "2 engineers, on a square or round tower",
+      "role": "Wide, inaccurate area attack",
+      "hp": null,
+      "arrows": null,
+      "bolts": null
+    },
+    {
+      "name": "Catapult",
+      "gold": 150,
+      "crew": "2 engineers",
+      "role": "Slow to fire, heavy damage",
+      "hp": 10000,
+      "arrows": 67,
+      "bolts": 14
+    },
+    {
+      "name": "Trebuchet",
+      "gold": 150,
+      "crew": "3 engineers",
+      "role": "Cannot move; longest range",
+      "hp": 12000,
+      "arrows": 120,
+      "bolts": 24
+    },
+    {
+      "name": "Fire Ballista",
+      "gold": 150,
+      "crew": "2 engineers",
+      "role": "Mobile ballista that starts fires",
+      "hp": 10000,
+      "arrows": 40,
+      "bolts": 40
+    },
+    {
+      "name": "Battering Ram",
+      "gold": 150,
+      "crew": null,
+      "role": "Heavy damage to walls, gates and towers",
+      "hp": 150000,
+      "arrows": 100,
+      "bolts": 38
+    },
+    {
+      "name": "Siege Tower",
+      "gold": 150,
+      "crew": "4 engineers",
+      "role": "Docks on a wall so infantry can climb it",
+      "hp": 240000,
+      "arrows": 160,
+      "bolts": 60
+    },
+    {
+      "name": "Portable Shield",
+      "gold": 5,
+      "crew": null,
+      "role": "Absorbs arrows for units behind it",
+      "hp": 10000,
+      "arrows": 400,
+      "bolts": 134
+    }
+  ]
+}

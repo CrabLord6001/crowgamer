@@ -1,0 +1,709 @@
+{
+  "missions": [
+    {
+      "n": 1,
+      "name": "Arrival",
+      "allies": [],
+      "enemies": [
+        "Sultan Abdul"
+      ],
+      "gold": "4,000 vs 2,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=1322",
+      "video": "7jUj2KZQJyo",
+      "conflict": null
+    },
+    {
+      "n": 2,
+      "name": "Setting Out",
+      "allies": [],
+      "enemies": [
+        "Caliph 'The Scorpion'"
+      ],
+      "gold": "2,000 vs 2,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=1337",
+      "video": "Ye-WkBoBqJA",
+      "conflict": null
+    },
+    {
+      "n": 3,
+      "name": "This Dusty Land",
+      "allies": [
+        "Richard I"
+      ],
+      "enemies": [
+        "Caliph 'The Scorpion'",
+        "Caliph 'The Jackal'"
+      ],
+      "gold": "10,000 each",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=1354",
+      "video": "g3SarvyICKc",
+      "conflict": null
+    },
+    {
+      "n": 4,
+      "name": "An Old Friend",
+      "allies": [],
+      "enemies": [
+        "Pig, Duc Truffe"
+      ],
+      "gold": "2,000 vs 4,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=1357",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 5,
+      "name": "The Arabian Adventure",
+      "allies": [],
+      "enemies": [
+        "Snake, Duc Beauregard",
+        "Snake, Doubletongue",
+        "Snake, Duke Vipertooth"
+      ],
+      "gold": "2,000 vs 4,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=1396",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 6,
+      "name": "The Endless Desert",
+      "allies": [
+        "Richard I"
+      ],
+      "enemies": [
+        "Wolf, Duc Volpe"
+      ],
+      "gold": "10,000 each",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=1397",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 7,
+      "name": "Greek Fire",
+      "allies": [],
+      "enemies": [
+        "Caliph 'The Scorpion'",
+        "Caliph 'The Jackal'"
+      ],
+      "gold": "2,000 vs 4,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=1410",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 8,
+      "name": "Sands of Time",
+      "allies": [],
+      "enemies": [
+        "Rat, Duc de Puce",
+        "Rat 'The Weasel'",
+        "Rat 'The Ferret'",
+        "Rat 'The Stoat'"
+      ],
+      "gold": "4,000 vs 2,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=1411",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 9,
+      "name": "The Oasis",
+      "allies": [],
+      "enemies": [
+        "Saladin 'The Wise'"
+      ],
+      "gold": "2,000 vs 2,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=1448",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 10,
+      "name": "Land of Palms",
+      "allies": [
+        "Rat, Duc de Puce"
+      ],
+      "enemies": [
+        "Saladin 'The Wise'",
+        "Sultan Abdul"
+      ],
+      "gold": "10,000 each",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=1451",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 11,
+      "name": "Rocky Valley",
+      "allies": [],
+      "enemies": [
+        "Pig, Duc Truffe",
+        "Pig, Duke of Pigsbury",
+        "Pig 'The Hog'"
+      ],
+      "gold": "4,000 vs 2,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=1477",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 12,
+      "name": "The Creek",
+      "allies": [],
+      "enemies": [
+        "Richard I"
+      ],
+      "gold": "10,000 each",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2018",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 13,
+      "name": "Heat of the Desert",
+      "allies": [],
+      "enemies": [
+        "Caliph 'The Scorpion'",
+        "Caliph 'The Jackal'"
+      ],
+      "gold": "4,000 vs 2,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2019",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 14,
+      "name": "Land of the Arab",
+      "allies": [
+        "The Pig"
+      ],
+      "enemies": [
+        "Saladin 'The Wise'",
+        "Caliph 'The Scorpion'",
+        "Sultan Abdul"
+      ],
+      "gold": "2,000 each",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2020",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 15,
+      "name": "Lions Mane",
+      "allies": [],
+      "enemies": [
+        "Richard the Lionheart"
+      ],
+      "gold": "2,000 vs 4,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2021",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 16,
+      "name": "The Desert Hunters",
+      "allies": [],
+      "enemies": [
+        "Saladin 'The Wise'",
+        "Saladin 'The Just'"
+      ],
+      "gold": "2,000 vs 4,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2022",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 17,
+      "name": "Realm of the Camels",
+      "allies": [],
+      "enemies": [
+        "Sultan Abdul",
+        "Sultan Ahmed",
+        "Sultan Mustapha"
+      ],
+      "gold": "2,000 vs 8,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2023",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 18,
+      "name": "A Barren Land",
+      "allies": [],
+      "enemies": [
+        "Snake, Duc Beauregard",
+        "Snake, Duc Vipertooth",
+        "Snake, Earl Doubletongue",
+        "Snake, Earl Poisonberry",
+        "Snake, Lord Python"
+      ],
+      "gold": "4,000 vs 2,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2024",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 19,
+      "name": "A Date with History",
+      "allies": [],
+      "enemies": [
+        "Wolf"
+      ],
+      "gold": "Wolf starts with 40,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2026",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 20,
+      "name": "The Saracen",
+      "allies": [
+        "Richard the Lionheart"
+      ],
+      "enemies": [
+        "Caliph 'The Scorpion'",
+        "Caliph 'The Jackal'",
+        "Caliph 'The Camel'"
+      ],
+      "gold": "2,000 vs 8,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2027",
+      "video": null,
+      "conflict": "Name: speedrun.com and Stronghold Heaven say \"The Saracen\"; the wiki says \"The Saracens\"."
+    },
+    {
+      "n": 21,
+      "name": "The Desert Wind",
+      "allies": [],
+      "enemies": [
+        "Rat, Duc de Puce",
+        "Pig, Duke Truffe",
+        "Pig, Duke of Pigsbury",
+        "Pig 'Boar'",
+        "Richard the Lionheart"
+      ],
+      "gold": "2,000 each",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2028",
+      "video": null,
+      "conflict": "The walkthrough lists Richard the Lionheart among the five adversaries without saying whether he is an enemy or an ally."
+    },
+    {
+      "n": 22,
+      "name": "Red Beak",
+      "allies": [],
+      "enemies": [
+        "Caliph 'The Scorpion'"
+      ],
+      "gold": "2,000 vs 8,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2029",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 23,
+      "name": "Flatland",
+      "allies": [],
+      "enemies": [
+        "Rat, Duc de Puce",
+        "Rat 'The Marten'",
+        "Rat 'The Weasel'",
+        "Rat 'The Ferret'",
+        "Rat, Duc Camembert"
+      ],
+      "gold": "2,000 vs 4,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2030",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 24,
+      "name": "Death in the Dunes",
+      "allies": [],
+      "enemies": [
+        "Four Sultans"
+      ],
+      "gold": "Deathmatch",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2031",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 25,
+      "name": "The Forgotten",
+      "allies": [],
+      "enemies": [
+        "Rat, Duc de Puce",
+        "Snake, Duc Beauregard",
+        "Pig, Duc Truffe",
+        "Wolf, Duc Volpe"
+      ],
+      "gold": "2,000 vs 4,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2032",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 26,
+      "name": "Vultures Claw",
+      "allies": [
+        "Snake, Duc Beauregard"
+      ],
+      "enemies": [
+        "Caliph 'The Scorpion'",
+        "Caliph 'The Jackal'",
+        "Sultan Abdul"
+      ],
+      "gold": "3,000 vs 40,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2033",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 27,
+      "name": "Arabian Knights",
+      "allies": [
+        "Snake, Duc Beauregard",
+        "Pig, Duc Truffe"
+      ],
+      "enemies": [
+        "Sultan Abdul",
+        "Saladin 'The Wise'"
+      ],
+      "gold": "2,000 vs 8,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2034",
+      "video": null,
+      "conflict": "Name: the wiki and Stronghold Heaven say \"Arabian Knights\"; speedrun.com lists \"Arabian Nights\"."
+    },
+    {
+      "n": 28,
+      "name": "A Place of Rest",
+      "allies": [],
+      "enemies": [
+        "Pig, Duke of Pigsbury",
+        "Pig, Duc Truffe"
+      ],
+      "gold": "2,000 vs 8,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2035",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 29,
+      "name": "Rivers of Blood",
+      "allies": [],
+      "enemies": [
+        "Sultan Abdul",
+        "Rat, Duc de Puce",
+        "Rat 'The Marten'",
+        "Rat 'The Weasel'",
+        "Rat 'The Ferret'"
+      ],
+      "gold": "Deathmatch, 10,000 each",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2036",
+      "video": null,
+      "conflict": "The walkthrough's opponent list has no Pig, but its text mentions one."
+    },
+    {
+      "n": 30,
+      "name": "Eye of the Camel",
+      "allies": [
+        "Richard the Lionheart"
+      ],
+      "enemies": [
+        "Saladin 'The Wise'",
+        "Sultan Abdul"
+      ],
+      "gold": "2,000 vs 8,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2037",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 31,
+      "name": "Warning Drums",
+      "allies": [],
+      "enemies": [
+        "Wolf, Duc Volpe",
+        "Wolf, Lord Fairfang",
+        "Wolf, Lord Lupus"
+      ],
+      "gold": "Deathmatch",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2038",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 32,
+      "name": "The Plains of Atum",
+      "allies": [],
+      "enemies": [
+        "Five lords"
+      ],
+      "gold": "2,000 vs 8,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2039",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 33,
+      "name": "Misty River",
+      "allies": [],
+      "enemies": [
+        "Richard I",
+        "Richard II"
+      ],
+      "gold": "2,000 vs 8,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2040",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 34,
+      "name": "The Coconut Grove",
+      "allies": [],
+      "enemies": [
+        "Caliph 'The Scorpion'",
+        "Snake, Duc Beauregard",
+        "Rat, Duc de Puce",
+        "Sultan Abdul",
+        "Pig, Duc Truffe"
+      ],
+      "gold": "3,000 vs 40,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2041",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 35,
+      "name": "Moonlight Pass",
+      "allies": [],
+      "enemies": [
+        "Wolf, Duc Volpe",
+        "Wolf, Lord Fairfang"
+      ],
+      "gold": "7,000 vs 20,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2042",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 36,
+      "name": "The Descent",
+      "allies": [
+        "The Pig"
+      ],
+      "enemies": [
+        "Two Snakes",
+        "Two Lionhearts"
+      ],
+      "gold": "2,000 vs 4,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2043",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 37,
+      "name": "Inferno",
+      "allies": [],
+      "enemies": [
+        "Caliph 'The Scorpion'",
+        "Caliph 'The Jackal'",
+        "Caliph 'The Camel'"
+      ],
+      "gold": "10,000 each",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2044",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 38,
+      "name": "The Assassins",
+      "allies": [],
+      "enemies": [
+        "Sultans only"
+      ],
+      "gold": "7,000 vs 20,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2045",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 39,
+      "name": "Red Skies",
+      "allies": [],
+      "enemies": [
+        "Richard I",
+        "Richard II",
+        "Wolf, Duc Volpe"
+      ],
+      "gold": "3,000 vs 40,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2046",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 40,
+      "name": "The Dunes",
+      "allies": [
+        "Richard the Lionheart"
+      ],
+      "enemies": [
+        "Four Pigs"
+      ],
+      "gold": "4,000 vs 2,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2047",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 41,
+      "name": "Thunder Hill",
+      "allies": [],
+      "enemies": [
+        "Richard the Lionheart",
+        "Caliph 'The Scorpion'",
+        "Caliph 'The Jackal'"
+      ],
+      "gold": "3,000 vs 40,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2048",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 42,
+      "name": "Hope Valley",
+      "allies": [
+        "Saladin 'The Wise'"
+      ],
+      "enemies": [
+        "Richard I",
+        "Richard II",
+        "Richard III"
+      ],
+      "gold": "2,000 vs 8,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2049",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 43,
+      "name": "The Desert Warriors",
+      "allies": [],
+      "enemies": [
+        "Seven Rats"
+      ],
+      "gold": "10,000 each",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2050",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 44,
+      "name": "A Plague of Sand",
+      "allies": [],
+      "enemies": [
+        "Two Pigs",
+        "Two Snakes",
+        "Two Rats"
+      ],
+      "gold": "4,000 vs 2,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2051",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 45,
+      "name": "Sandstorm",
+      "allies": [],
+      "enemies": [
+        "Sultan Abdul",
+        "Sultan Ahmed",
+        "Sultan Mustapha",
+        "Sultan Hashim"
+      ],
+      "gold": "3,000 vs 40,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2052",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 46,
+      "name": "Nightmare",
+      "allies": [],
+      "enemies": [
+        "The Sultan",
+        "The Rat",
+        "The Snake",
+        "The Pig",
+        "Saladin",
+        "Richard I"
+      ],
+      "gold": "2,000 each",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2053",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 47,
+      "name": "The Lost Sea",
+      "allies": [
+        "Richard the Lionheart"
+      ],
+      "enemies": [
+        "Sultan Abdul",
+        "Sultan Ahmed",
+        "Saladin 'The Wise'",
+        "Saladin 'The Just'"
+      ],
+      "gold": "3,000 vs 40,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2054",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 48,
+      "name": "Hades",
+      "allies": [],
+      "enemies": [
+        "Richard II",
+        "Richard I",
+        "The Caliph",
+        "The Pig"
+      ],
+      "gold": "10,000 each",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2055",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 49,
+      "name": "The Mother of All Wars",
+      "allies": [
+        "Caliph 'The Scorpion'",
+        "Sultan Abdul"
+      ],
+      "enemies": [
+        "Richard I",
+        "Richard II",
+        "Richard III",
+        "Pig, Duke Truffe",
+        "Pig, Duke of Pigsbury"
+      ],
+      "gold": "3,000 vs 40,000",
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2056",
+      "video": null,
+      "conflict": null
+    },
+    {
+      "n": 50,
+      "name": "Final Victory",
+      "allies": [],
+      "enemies": [],
+      "gold": null,
+      "walkthrough": "https://stronghold.heavengames.com/downloads/showfile.php?fileid=2057",
+      "video": null,
+      "conflict": null
+    }
+  ]
+}

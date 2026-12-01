@@ -767,3 +767,110 @@
   opacity: 0.6;
   margin-top: 2px;
 }
+
+/* ── Stronghold Crusader ─────────────────────────────────────── */
+
+.shc {
+  --row: #11151d;
+}
+.shc-table th,
+.shc-table td {
+  padding-right: 14px;
+}
+.shc-table tbody th {
+  white-space: normal;
+  min-width: 170px;
+}
+.shc-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.shc-sub .nowrap {
+  white-space: nowrap;
+}
+.shc-table td.shc-note {
+  min-width: 220px;
+  color: var(--dim);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.shc-name a:hover {
+  color: var(--accent);
+}
+.shc-sub {
+  display: block;
+  font-size: 13px;
+  color: var(--dim);
+  font-weight: 400;
+  margin-top: 2px;
+}
+.shc-table .nowrap {
+  white-space: nowrap;
+}
+.shc-table .none {
+  color: var(--border);
+}
+.shc-flag {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--accent);
+  border-radius: 3px;
+  font-size: 12px;
+  line-height: 1;
+  padding: 2px 4px;
+  cursor: pointer;
+}
+.shc-flag.on,
+.shc-flag:hover {
+  background: var(--accent-dim);
+}
+.shc-table tr.shc-noterow td {
+  padding-top: 0;
+  font-size: 14px;
+  color: var(--dim);
+}
+.shc-table tr:has(+ .shc-noterow) th,
+.shc-table tr:has(+ .shc-noterow) td {
+  border-bottom: 0;
+}
+.shc-noterow p {
+  margin: 0 0 4px;
+  line-height: 1.5;
+}
+.shc-conflict {
+  color: var(--text);
+}
+.shc-table thead th,
+.alc-table.shc-table thead th.num {
+  font-family: var(--font);
+  color: var(--dim);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+/* The long numeric headers break onto two lines ("Arrows / to kill") in the
+   markup, so the number columns stay narrow. */
+.alc-table.shc-table thead th.num {
+  white-space: nowrap;
+  line-height: 1.3;
+}
+/* A dozen columns need more air between them than the 10px default. */
+.alc-table.shc-table th,
+.alc-table.shc-table td {
+  padding: 10px 20px 10px 0;
+}
+.alc-table.shc-table thead th {
+  padding-top: 0;
+  padding-bottom: 12px;
+  vertical-align: bottom;
+}
+.alc-table.shc-table th:last-child,
+.alc-table.shc-table td:last-child {
+  padding-right: 0;
+}
+.shc .flw-count {
+  margin-bottom: 14px;
+}

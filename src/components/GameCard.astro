@@ -19,7 +19,10 @@ const statusLabel = {
 // A tall emblem capped at the same height as a square badge reads as much
 // smaller, so portrait logos get a taller box and are capped by width instead.
 const portrait = d.logo ? d.logo.height > d.logo.width * 1.15 : false;
-const logoHeight = portrait ? 104 : 72;
+// A wide wordmark capped at a badge's 150px width would shrink to unreadable
+// lettering, so landscape logos get a wider box at a similar visual weight.
+const wide = d.logo ? d.logo.width > d.logo.height * 2 : false;
+const logoHeight = portrait ? 104 : wide ? 76 : 72;
 ---
 
 <a href={`/games/${game.id}/`} class="card" style={`--game: ${d.accent}`}>
@@ -33,7 +36,7 @@ const logoHeight = portrait ? 104 : 72;
           alt={d.title}
           height={logoHeight}
           densities={[1, 2]}
-          class:list={{ portrait }}
+          class:list={{ portrait, wide }}
         />
       ) : (
         <span class="wordmark">{d.title}</span>
@@ -110,6 +113,10 @@ const logoHeight = portrait ? 104 : 72;
   }
   .logo :global(img.portrait) {
     max-height: 104px;
+  }
+  .logo :global(img.wide) {
+    max-height: 76px;
+    max-width: 240px;
   }
 
   .card:hover .logo :global(img) {
