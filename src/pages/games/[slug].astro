@@ -176,11 +176,16 @@ const statusLabel = {
   .tools > :global(*) {
     flex: 0 1 300px;
   }
-  /* Two or four tools read as one row or a 2x2 block; three to a row would
-     strand the fourth on a line of its own. */
+  /* Two or four tools fill the row as two equal columns, matching the tips
+     grid below; three to a row would strand the fourth on a line of its own. */
   .tools.pairs {
-    max-width: 620px;
-    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 720px) {
+    .tools.pairs {
+      grid-template-columns: repeat(2, 1fr);
+    }
   }
 
   /* Two columns rather than auto-fit: at the 1000px wrap auto-fit gives three,
