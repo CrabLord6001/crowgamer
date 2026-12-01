@@ -851,10 +851,26 @@
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
-/* Let the long numeric headers ("Arrows to kill") wrap to two lines so the
-   number columns stay narrow and the rating columns keep their room. */
+/* The long numeric headers break onto two lines ("Arrows / to kill") in the
+   markup, so the number columns stay narrow. */
 .alc-table.shc-table thead th.num {
-  white-space: normal;
-  max-width: 84px;
+  white-space: nowrap;
   line-height: 1.3;
+}
+/* A dozen columns need more air between them than the 10px default. */
+.alc-table.shc-table th,
+.alc-table.shc-table td {
+  padding: 10px 20px 10px 0;
+}
+.alc-table.shc-table thead th {
+  padding-top: 0;
+  padding-bottom: 12px;
+  vertical-align: bottom;
+}
+.alc-table.shc-table th:last-child,
+.alc-table.shc-table td:last-child {
+  padding-right: 0;
+}
+.shc .flw-count {
+  margin-bottom: 14px;
 }

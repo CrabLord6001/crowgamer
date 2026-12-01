@@ -17,6 +17,7 @@ const cited = [s.handbook, s.heavenhp, s.wiki, s.thegamer, s.preview];
   description={`All ${data.units.length} Stronghold Crusader: Definitive Edition units and ${data.siege.length} siege engines: gold cost, equipment, where each is trained, and how they rate in melee, range, defense and speed.`}
   lede="Gold is the hire cost; European units also need the listed equipment in the armory. HP and hits to kill come from a 2009 Crusader Extreme table, as no Definitive Edition numbers are published. Ratings are a Steam guide's own words. ⚑ marks a unit where sources disagree."
   wide
+  xwide
 >
   <p class="alc-src shc-sources">
     {cited.map((c, i) => (
@@ -38,7 +39,7 @@ const cited = [s.handbook, s.heavenhp, s.wiki, s.thegamer, s.preview];
   <div class="alc-scroll">
     <table class="alc-table shc-table siege">
       <thead>
-        <tr><th>Engine</th><th class="num">Gold</th><th class="num">HP</th><th class="num">Arrows to kill</th><th class="num">Bolts to kill</th><th>Crew</th><th>Use</th></tr>
+        <tr><th>Engine</th><th class="num">Gold</th><th class="num">HP</th><th class="num">Arrows<br />to kill</th><th class="num">Bolts<br />to kill</th><th>Crew</th><th>Use</th></tr>
       </thead>
       <tbody>
         {data.siege.map((e) => (

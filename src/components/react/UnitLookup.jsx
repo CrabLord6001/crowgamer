@@ -83,8 +83,8 @@ export default function UnitLookup({ units, buildings }) {
               <SortHead label="Unit" field="name" />
               <SortHead label="Gold" field="gold" align="right" />
               <SortHead label="HP" field="hp" align="right" />
-              <th className="num" title="Archer hits to kill">Arrows to kill</th>
-              <th className="num" title="Crossbowman hits to kill">Bolts to kill</th>
+              <th className="num" title="Archer hits to kill">Arrows<br />to kill</th>
+              <th className="num" title="Crossbowman hits to kill">Bolts<br />to kill</th>
               <th>Melee</th>
               <th>Ranged</th>
               <th>Defense</th>
