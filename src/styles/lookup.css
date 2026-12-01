@@ -786,6 +786,15 @@
   align-items: center;
   gap: 6px;
 }
+.shc-sub .nowrap {
+  white-space: nowrap;
+}
+.shc-table td.shc-note {
+  min-width: 220px;
+  color: var(--dim);
+  font-size: 14px;
+  line-height: 1.5;
+}
 .shc-name a:hover {
   color: var(--accent);
 }
@@ -841,4 +850,11 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
+}
+/* Let the long numeric headers ("Arrows to kill") wrap to two lines so the
+   number columns stay narrow and the rating columns keep their room. */
+.alc-table.shc-table thead th.num {
+  white-space: normal;
+  max-width: 84px;
+  line-height: 1.3;
 }

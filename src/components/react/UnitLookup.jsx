@@ -91,6 +91,7 @@ export default function UnitLookup({ units, buildings }) {
               <th>Speed</th>
               <th>Ladders</th>
               <th>Moat</th>
+              <th>Notes</th>
             </tr>
           </thead>
           <tbody>
@@ -119,10 +120,15 @@ export default function UnitLookup({ units, buildings }) {
                           </button>
                         )}
                       </span>
-                      <span className="shc-sub">
-                        {u.at}
-                        {u.equipment ? ` · ${u.equipment}` : ''}
-                      </span>
+                      <span className="shc-sub">{u.at}</span>
+                      {u.equipment && (
+                        <span className="shc-sub">
+                          {/* Wrap only between items, so "leather armor" stays on one line. */}
+                          {u.equipment.split(', ').map((e, i, all) => (
+                            <span key={e} className="nowrap">{e}{i < all.length - 1 ? ', ' : ''}</span>
+                          ))}
+                        </span>
+                      )}
                     </th>
                     <td className="num">{u.gold}</td>
                     <td className="num">{u.hp != null ? u.hp.toLocaleString('en-US') : dash}</td>
@@ -134,12 +140,12 @@ export default function UnitLookup({ units, buildings }) {
                     <td className="nowrap">{u.speed ?? dash}</td>
                     <td>{yes(u.ladders)}</td>
                     <td>{yes(u.moat)}</td>
+                    <td className="shc-note">{u.note ?? dash}</td>
                   </tr>
-                  {(u.note || isOpen) && (
+                  {isOpen && (
                     <tr className="shc-noterow">
-                      <td colSpan={11}>
-                        {u.note && <p>{u.note}</p>}
-                        {isOpen && u.conflicts.map((c) => <p key={c} className="shc-conflict">⚑ {c}</p>)}
+                      <td colSpan={12}>
+                        {u.conflicts.map((c) => <p key={c} className="shc-conflict">⚑ {c}</p>)}
                       </td>
                     </tr>
                   )}
