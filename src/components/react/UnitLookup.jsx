@@ -16,7 +16,12 @@ export default function UnitLookup({ units, buildings }) {
       .filter((u) => (at === 'all' || u.at === at) && (!q || u.name.toLowerCase().includes(q)));
     const dir = sort.dir === 'asc' ? 1 : -1;
     return out.sort((a, b) => {
-      if (sort.field === 'gold') return (a.gold - b.gold) * dir || a.order - b.order;
+      if (sort.field === 'gold' || sort.field === 'hp') {
+        // Units with no published number sort last in either direction.
+        const av = a[sort.field], bv = b[sort.field];
+        if (av == null || bv == null) return (av == null) - (bv == null) || a.order - b.order;
+        return (av - bv) * dir || a.order - b.order;
+      }
       if (sort.field === 'name') return a.name.localeCompare(b.name) * dir;
       return (a.order - b.order) * dir;
     });
@@ -77,6 +82,9 @@ export default function UnitLookup({ units, buildings }) {
             <tr>
               <SortHead label="Unit" field="name" />
               <SortHead label="Gold" field="gold" align="right" />
+              <SortHead label="HP" field="hp" align="right" />
+              <th className="num" title="Archer hits to kill">Arrows to kill</th>
+              <th className="num" title="Crossbowman hits to kill">Bolts to kill</th>
               <th>Melee</th>
               <th>Ranged</th>
               <th>Defense</th>
@@ -117,6 +125,9 @@ export default function UnitLookup({ units, buildings }) {
                       </span>
                     </th>
                     <td className="num">{u.gold}</td>
+                    <td className="num">{u.hp != null ? u.hp.toLocaleString('en-US') : dash}</td>
+                    <td className="num">{u.arrows ?? dash}</td>
+                    <td className="num">{u.bolts ?? dash}</td>
                     <td>{u.melee ?? dash}</td>
                     <td>{u.ranged ?? dash}</td>
                     <td>{u.defense ?? dash}</td>
@@ -126,7 +137,7 @@ export default function UnitLookup({ units, buildings }) {
                   </tr>
                   {(u.note || isOpen) && (
                     <tr className="shc-noterow">
-                      <td colSpan={8}>
+                      <td colSpan={11}>
                         {u.note && <p>{u.note}</p>}
                         {isOpen && u.conflicts.map((c) => <p key={c} className="shc-conflict">⚑ {c}</p>)}
                       </td>

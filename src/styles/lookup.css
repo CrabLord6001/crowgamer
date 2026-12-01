@@ -833,7 +833,9 @@
 .shc-conflict {
   color: var(--text);
 }
-.shc-table thead th {
+.shc-table thead th,
+.alc-table.shc-table thead th.num {
+  font-family: var(--font);
   color: var(--dim);
   font-size: 13px;
   font-weight: 700;

@@ -7,7 +7,7 @@ import '../../../styles/lookup.css';
 // Building order as the game's own roster groups them (the wiki's unit navbox).
 const buildings = [...new Set(data.units.map((u) => u.at))];
 const s = data.sources;
-const cited = [s.handbook, s.wiki, s.thegamer, s.preview];
+const cited = [s.handbook, s.heavenhp, s.wiki, s.thegamer, s.preview];
 ---
 
 <ToolPage
@@ -15,7 +15,7 @@ const cited = [s.handbook, s.wiki, s.thegamer, s.preview];
   title="Stronghold Crusader DE units — cost, ratings and where to train | CrowGamer"
   heading="Unit Reference"
   description={`All ${data.units.length} Stronghold Crusader: Definitive Edition units and ${data.siege.length} siege engines: gold cost, equipment, where each is trained, and how they rate in melee, range, defense and speed.`}
-  lede="Gold is the hire cost; European units also need the listed equipment in the armory. No source publishes Definitive Edition hit points or damage, so ratings are a Steam guide's own words. ⚑ marks a unit where sources disagree."
+  lede="Gold is the hire cost; European units also need the listed equipment in the armory. HP and hits to kill come from a 2009 Crusader Extreme table, as no Definitive Edition numbers are published. Ratings are a Steam guide's own words. ⚑ marks a unit where sources disagree."
   wide
 >
   <p class="alc-src shc-sources">
@@ -32,18 +32,22 @@ const cited = [s.handbook, s.wiki, s.thegamer, s.preview];
   <h2 class="section-title siege-title">Siege Engines</h2>
   <p class="alc-src">
     Built at the Engineer's Guild and crewed by engineers. Costs from
-    <a href={s.thegamer.url} target="_blank" rel="noopener noreferrer">TheGamer ↗</a>
+    <a href={s.thegamer.url} target="_blank" rel="noopener noreferrer">TheGamer ↗</a>; HP from the
+    <a href={s.heavenhp.url} target="_blank" rel="noopener noreferrer">HP table ↗</a>
   </p>
   <div class="alc-scroll">
     <table class="alc-table shc-table siege">
       <thead>
-        <tr><th>Engine</th><th class="num">Gold</th><th>Crew</th><th>Use</th></tr>
+        <tr><th>Engine</th><th class="num">Gold</th><th class="num">HP</th><th class="num">Arrows to kill</th><th class="num">Bolts to kill</th><th>Crew</th><th>Use</th></tr>
       </thead>
       <tbody>
         {data.siege.map((e) => (
           <tr>
             <th scope="row">{e.name}</th>
             <td class="num">{e.gold}</td>
+            <td class="num">{e.hp != null ? e.hp.toLocaleString('en-US') : <span class="none">—</span>}</td>
+            <td class="num">{e.arrows ?? <span class="none">—</span>}</td>
+            <td class="num">{e.bolts ?? <span class="none">—</span>}</td>
             <td>{e.crew ?? <span class="none">—</span>}</td>
             <td>{e.role}</td>
           </tr>

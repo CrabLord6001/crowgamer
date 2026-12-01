@@ -17,6 +17,8 @@ SOURCES = {
     'steam': {'label': 'Steam', 'title': 'Steam store page', 'url': 'https://store.steampowered.com/app/3024040/'},
     'worthplaying': {'label': 'Worthplaying', 'title': 'Details Its New Units And AI Characters (May 1, 2025)',
                      'url': 'https://www.worthplaying.com/article/2025/5/1/news/145990-stronghold-crusader-definitive-edition-details-its-new-units-and-ai-characters-trailer/'},
+    'heavenhp': {'label': 'HP table', 'title': 'Unit Health Table (sethyboy, Stronghold Heaven, Feb 17, 2009; read from Crusader Extreme game memory)',
+                 'url': 'https://stronghold.heavengames.com/downloads/showfile.php?fileid=5681'},
     'heaven': {'label': 'Stronghold Heaven', 'title': 'Skirmish Trail Walkthroughs', 'url': 'https://stronghold.heavengames.com/sc/dl/walkthrus/'},
     'speedrun': {'label': 'speedrun.com', 'title': 'Stronghold Crusader: The Definitive Edition levels', 'url': 'https://www.speedrun.com/Stronghold_Crusader_The_Definitive_Edition/levels'},
     'wikitrail': {'label': 'Wiki', 'title': 'Stronghold Crusader - Skirmish Walkthroughs', 'url': 'https://stronghold.fandom.com/wiki/Stronghold_Crusader_-_Skirmish_Walkthroughs'},
@@ -81,6 +83,26 @@ unit('Engineer', G, 30, None, None, None, 'Very low', 'Medium', False, True, "En
 unit('Ladderman', G, 4, None, None, None, 'Very low', 'High', False, False, 'Ladderman/Stronghold Crusader',
      ['Cost: the wiki and TheGamer give 4 gold; the Steam guide table gives 30 but its own text calls laddermen cheaper than slaves (5).'])
 
+# Hit points and damage taken per hit from archers and crossbowmen, from the
+# Heaven "Unit Health Table" (Crusader Extreme, 2009). Not verified for the
+# Definitive Edition. Arabian bowmen and horse archers hit like the table's
+# "arab archer". Hits to kill = ceil(HP / damage per hit).
+HP = {  # name: (hp, from archer, from crossbow)
+    'Swordsman': (25000, 150, 2200), 'Arabian Swordsman': (20000, 300, 8000), 'Archer': (10000, 2000, 15000),
+    'Assassin': (15000, 1500, 8000), 'Slinger': (9000, 4000, 8000), 'Slave': (6000, 7000, 6000),
+    'Fire Thrower': (7000, 1250, 8000), 'Spearman': (10000, 3325, 15000), 'Horse Archer': (10000, 1250, 8000),
+    'Arabian Bowman': (12000, 2000, 10000), 'Maceman': (15000, 1000, 5000), 'Crossbowman': (15000, 1500, 5000),
+    'Knight': (20000, 150, 2500), 'Pikeman': (50000, 1000, 3000), 'Ladderman': (5000, 1000, 2500),
+    'Engineer': (5000, 2000, 10000), 'Tunneler': (10000, 5000, 15000),
+    'Battering Ram': (150000, 1500, 4000), 'Portable Shield': (10000, 25, 75), 'Trebuchet': (12000, 100, 500),
+    'Siege Tower': (240000, 1500, 4000), 'Catapult': (10000, 150, 750), 'Fire Ballista': (10000, 250, 250),
+}
+def hits(name):
+    if name not in HP: return dict(hp=None, arrows=None, bolts=None)
+    h, a, x = HP[name]
+    return dict(hp=h, arrows=-(-h // a), bolts=-(-h // x))
+for u in U: u.update(hits(u['name']))
+
 SIEGE = [  # TheGamer, siege table. Crew counts as TheGamer states them.
     dict(name='Ballista', gold=50, crew='2 engineers, on a square or round tower', role='Long-range bolts that break siege engines and armored units'),
     dict(name='Mangonel', gold=50, crew='2 engineers, on a square or round tower', role='Wide, inaccurate area attack'),
@@ -91,6 +113,8 @@ SIEGE = [  # TheGamer, siege table. Crew counts as TheGamer states them.
     dict(name='Siege Tower', gold=150, crew='4 engineers', role='Docks on a wall so infantry can climb it'),
     dict(name='Portable Shield', gold=5, crew=None, role='Absorbs arrows for units behind it'),
 ]
+
+for e in SIEGE: e.update(hits(e['name']))
 
 # ---------------------------------------------------------------- lords
 L = []
