@@ -222,7 +222,7 @@ TRAIL_CONFLICTS = {
  29: "The walkthrough's opponent list has no Pig, but its text mentions one.",
  21: 'The walkthrough lists Richard the Lionheart among the five adversaries without saying whether he is an enemy or an ally.',
 }
-VIDEOS = {1: '7jUj2KZQJyo', 2: 'Ye-WkBoBqJA', 3: 'g3SarvyICKc'}
+VIDEOS = {1: '7jUj2KZQJyo', 2: 'Ye-WkBoBqJA', 3: 'g3SarvyICKc', 4: 'nh2FHWPoIkc'}
 
 missions = []
 for n, name, fid, allies, enemies, gold in T:
