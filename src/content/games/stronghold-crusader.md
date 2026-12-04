@@ -50,6 +50,10 @@ tips:
   - Each heavy camel takes two peasants to recruit
   - AI lords never use portable shields, so tower ballistae can pick off their siege engines
 videos:
+  - title: "Classic Trail 5: The Arabian Adventure"
+    desc: Mission 5, against three Snakes.
+    youtubeId: 0mbdZA7tIEI
+    date: 2026-12-03
   - title: "Classic Trail 4: An Old Friend"
     desc: Mission 4, one on one against the Pig, Duc Truffe.
     youtubeId: nh2FHWPoIkc
